@@ -1,0 +1,57 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+/* Table */
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #333;
+    color: white;
+}
+
+/* Subject Colors */
+.math { background: #ffcccb; }
+.cs { background: #add8e6; }
+.eng { background: #90ee90; }
+.lab { background: #fdd835; }
+.sports { background: #ffb347; }
+
+.break {
+    background: #333;
+    color: white;
+    font-weight: bold;
+}
+
+/* Hover */
+td:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
